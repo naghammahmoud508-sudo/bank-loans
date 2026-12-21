@@ -1,10 +1,9 @@
-/* تنسيق الخلفية العامة */
 .stApp {
     background-color: #f8fafc;
     color: #0f172a;
 }
 
-/* تنسيق العنوان الرئيسي */
+
 h1 {
     color: #0f172a;
     font-size: 2rem;
@@ -13,14 +12,14 @@ h1 {
     padding-bottom: 2rem;
 }
 
-/* تنسيق العناوين الفرعية */
+
 h2, h3 {
     color: #1e293b;
     font-weight: 600;
     padding-top: 1rem;
 }
 
-/* تأطير مخصص لحقول الإدخال */
+
 .stNumberInput, .stSelectbox {
     background-color: #ffffff;
     border: 1px solid #e2e8f0;
@@ -29,7 +28,7 @@ h2, h3 {
     box-shadow: 0 1px 3px rgba(0,0,0,0.05);
 }
 
-/* تخصيص زر التوقع */
+
 .stButton > button {
     background-color: #1e3a8a;
     color: white;
@@ -46,7 +45,7 @@ h2, h3 {
     background-color: #1d4ed8;
 }
 
-/* تخصيص رسائل النتيجة بشكل احترافي */
+
 div[data-testid="stSuccess"], div[data-testid="stError"] {
     border-radius: 10px;
     padding: 15px;
@@ -66,7 +65,7 @@ div[data-testid="stError"] {
     border: 1px solid #fecaca;
 }
 
-/* تخصيص الجداول */
+
 table {
     border-collapse: collapse;
     width: 100%;
